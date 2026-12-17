@@ -1,0 +1,5 @@
+Aula8
+PC1A8, RYZEN 7 7524 U, 16 GB, 512 GB, operativo
+PC2A8, RYZEN 7 7524 U, 8 GB, 512 GB, mantemento
+PC3A8, RYZEN 7 7524 U, 16 GB, 1024 GB, avariado
+PC4A8, RYZEN 7 7524 U, 16 GB, 512 GB, operativo

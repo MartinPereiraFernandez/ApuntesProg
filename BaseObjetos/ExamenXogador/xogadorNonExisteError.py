@@ -1,0 +1,2 @@
+class XogadorNonExisteError(Exception):
+    pass

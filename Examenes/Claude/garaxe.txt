@@ -1,0 +1,3 @@
+Vigo
+1234ABC, Seat Ibiza, 52000 , libre
+5678DEF, Ford Focus, 80000 , taller

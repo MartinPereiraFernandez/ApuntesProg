@@ -1,0 +1,2 @@
+class VehiculoNonExisteError(Exception):
+    pass
